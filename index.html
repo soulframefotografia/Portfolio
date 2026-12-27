@@ -79,6 +79,10 @@
   .btn-primary:hover{background:var(--rose-deep);transform:translateY(-2px)}
   .btn-ghost{border-color:var(--line);color:var(--ink)}
   .btn-ghost:hover{border-color:var(--rose);color:var(--rose-deep)}
+  .btn-video{border-color:var(--rose);color:var(--rose-deep);font-weight:400}
+  .btn-video:hover{background:var(--rose-deep);color:#fff}
+  .hero-actions .btn{padding:15px 21px;white-space:nowrap}
+  @media(max-width:1080px){nav ul,.nav-cta{display:none}.burger{display:flex}nav ul.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:rgba(247,242,234,.98);padding:14px 28px;border-bottom:1px solid var(--line-soft)}nav ul.open li{padding:14px 0;border-bottom:1px solid var(--line-soft)}}
   /* hero photo */
   .hero-photo{position:relative;aspect-ratio:4/5;border-radius:6px;overflow:hidden;background:var(--grad);border:1px solid var(--line-soft);box-shadow:0 30px 60px -30px rgba(36,31,27,.35)}
   .hero-photo .hero-frame{
@@ -327,6 +331,7 @@
       <ul id="menu">
         <li><a href="#quem-faz">Sobre mim</a></li>
         <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="producao.html">Edição de vídeo</a></li>
         <li><a href="#investimento">Orçamento</a></li>
         <li><a href="#contato">Contato</a></li>
       </ul>
@@ -347,6 +352,7 @@
       <div class="hero-actions reveal in d4">
         <a class="btn btn-primary" href="#investimento">Ver orçamento</a>
         <a class="btn btn-ghost" href="#portfolio">Explorar portfólio</a>
+        <a class="btn btn-ghost btn-video" href="producao.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Edição de vídeo</a>
       </div>
     </div>
     <div class="hero-photo reveal in d2">
@@ -664,7 +670,7 @@
         <p>Fotografia com alma. Ensaios autorais e atemporais em São Paulo e região.</p>
       </div>
       <div class="foot-links">
-        <div class="foot-col"><h4>Navegação</h4><a href="#portfolio">Portfólio</a><a href="#sobre">Sobre</a><a href="#investimento">Orçamento</a><a href="#contato">Contato</a></div>
+        <div class="foot-col"><h4>Navegação</h4><a href="#portfolio">Portfólio</a><a href="producao.html">Edição de vídeo</a><a href="#sobre">Sobre</a><a href="#investimento">Orçamento</a><a href="#contato">Contato</a></div>
         <div class="foot-col"><h4>Ensaios</h4><a href="#investimento">Feminino</a><a href="#investimento">Masculino</a><a href="#investimento">Gestante &amp; Casal</a><a href="#investimento">Corporativo</a></div>
         <div class="foot-col"><h4>Contato</h4><a href="#" data-wa="footer">WhatsApp</a><a id="ig-link2" href="#">Instagram</a><a href="#">São Paulo · SP</a></div>
       </div>
